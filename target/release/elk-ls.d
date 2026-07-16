@@ -1,1 +1,0 @@
-/home/mates/zed_extensions/zed-elk-extension/target/release/elk-ls: /home/mates/zed_extensions/zed-elk-extension/elk-ls/src/catalog.rs /home/mates/zed_extensions/zed-elk-extension/elk-ls/src/document.rs /home/mates/zed_extensions/zed-elk-extension/elk-ls/src/elk_client.rs /home/mates/zed_extensions/zed-elk-extension/elk-ls/src/main.rs

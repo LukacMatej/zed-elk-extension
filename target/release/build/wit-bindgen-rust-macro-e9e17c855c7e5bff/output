@@ -1,2 +1,0 @@
-cargo:rerun-if-changed=build.rs
-cargo:rustc-env=DEBUG_OUTPUT_DIR=/home/mates/zed_extensions/zed-elk-extension/target/release/build/wit-bindgen-rust-macro-e9e17c855c7e5bff/out
