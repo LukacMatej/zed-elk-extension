@@ -1,0 +1,15 @@
+id = "elk-stack"
+name = "ELK Stack"
+version = "0.1.0"
+schema_version = 1
+authors = ["Matěj Lukáč<m.lukac@netsystem.cz>"]
+description = "Author and run Elasticsearch/Kibana requests directly in Zed, with autocomplete, hover docs, and inline responses."
+repository = "https://github.com/LukacMatej/zed-elk-extension"
+
+[language_servers.elk-ls]
+name = "ELK Language Server"
+languages = ["ELK"]
+
+#[grammars.elk]
+#repository = "https://github.com/yourname/tree-sitter-elk"
+#rev = "main"

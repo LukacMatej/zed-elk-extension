@@ -1,0 +1,18 @@
+[package]
+name = "elk-stack-extension"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.5.0"
+
+[workspace]
+resolver = "2"
+members = [".", "elk-ls"]
+
+# `elk-ls` (the language server) is a separate native binary, built and
+# distributed independently of the WASM extension — see README.md.

@@ -100,7 +100,7 @@ Add your cluster connection to Zed's `settings.json`:
       "initialization_options": {
         "url": "https://localhost:9200",
         "kibana_url": "http://localhost:5601",
-        "auth": { "type": "api_key", "value": "OU9KLWFwOEJ4VzFxRGVyVEtxR2c6b1RvRGI4dUswS3IzUWRZMmctamdzZw==" },
+        "auth": { "type": "api_key", "value": "ApiKey" },
         "insecure_skip_tls_verify": false
       }
     }

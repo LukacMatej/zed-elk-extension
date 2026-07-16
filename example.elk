@@ -1,0 +1,15 @@
+GET /_cluster/health
+
+###
+GET /_cat/indices?format=json
+
+###
+POST /my-index/_search
+{
+  "query": {
+    "match": {
+      "message": "error"
+    }
+  },
+  "size": 10
+}
